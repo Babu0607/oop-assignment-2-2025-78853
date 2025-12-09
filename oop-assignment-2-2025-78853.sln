@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "oop-assignment-2-2025-78853", "oop-assignment-2-2025-78853\oop-assignment-2-2025-78853.csproj", "{614D69AB-0FA2-4E30-BBE1-AC68B13EB93C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{614D69AB-0FA2-4E30-BBE1-AC68B13EB93C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{614D69AB-0FA2-4E30-BBE1-AC68B13EB93C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{614D69AB-0FA2-4E30-BBE1-AC68B13EB93C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{614D69AB-0FA2-4E30-BBE1-AC68B13EB93C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

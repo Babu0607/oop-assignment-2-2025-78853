@@ -1,0 +1,15 @@
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/bin/Debug/net7.0/oop-assignment-2-2025-78853
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/bin/Debug/net7.0/oop-assignment-2-2025-78853.deps.json
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/bin/Debug/net7.0/oop-assignment-2-2025-78853.runtimeconfig.json
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/bin/Debug/net7.0/oop-assignment-2-2025-78853.dll
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/bin/Debug/net7.0/oop-assignment-2-2025-78853.pdb
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.csproj.AssemblyReference.cache
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.GeneratedMSBuildEditorConfig.editorconfig
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.AssemblyInfoInputs.cache
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.AssemblyInfo.cs
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.csproj.CoreCompileInputs.cache
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.dll
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/refint/oop-assignment-2-2025-78853.dll
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.pdb
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/oop-assignment-2-2025-78853.genruntimeconfig.cache
+/Users/babu/Desktop/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/oop-assignment-2-2025-78853/obj/Debug/net7.0/ref/oop-assignment-2-2025-78853.dll
